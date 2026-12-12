@@ -1,0 +1,46 @@
+{
+  "name": "camoufox-mcp",
+  "version": "0.1.0",
+  "description": "Playwright-MCP-style browser control for Camoufox profiles, over MCP stdio",
+  "type": "module",
+  "bin": {
+    "camoufox-mcp": "bin/camoufox-mcp.js"
+  },
+  "exports": {
+    ".": "./src/server.mjs",
+    "./launch": "./src/launch.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/camoufox-mcp.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "camoufox": "^0.5.9"
+  },
+  "keywords": [
+    "mcp",
+    "camoufox",
+    "playwright",
+    "firefox",
+    "browser-automation",
+    "anti-detect"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YakovlevCoded/camoufox-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YakovlevCoded/camoufox-mcp/issues"
+  },
+  "homepage": "https://github.com/YakovlevCoded/camoufox-mcp#readme"
+}
