@@ -140,6 +140,19 @@ camoufox-mcp [--launcher file] [--profiles-dir dir] [--profile name]
 - SOCKS5 with username/password is not supported: Firefox cannot authenticate to SOCKS at all. Terminate auth locally (e.g. a small forwarder on `127.0.0.1`) or use an HTTP proxy.
 - Tested on macOS and Linux with Node 20/22/24.
 
+## Prior art
+
+Camoufox MCP servers already exist, for example
+[whit3rabbit/camoufox-mcp](https://github.com/whit3rabbit/camoufox-mcp),
+[RobithYusuf/mcp-camoufox](https://github.com/RobithYusuf/mcp-camoufox) and
+[ehmo/gomoufox](https://github.com/ehmo/gomoufox).
+
+This one is deliberately small: the same tool surface as Playwright MCP
+(launch / snapshot / screenshot / click / type / evaluate), persistent named
+profiles, and a single `--launcher` hook for plugging in your own VPN, proxy or
+device pinning. If you need 100+ tools or a REST server, the projects above are
+a better fit.
+
 ## License
 
 MIT
